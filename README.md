@@ -6,7 +6,11 @@ Publish a daily Quran reading from Google Apps Script: a page image and Maher Al
 
 <img src="examples/page-001.png" alt="Quran page 1: the seven verses of Surah Al-Fatihah in Arabic" width="360">
 
-**[Listen to Sheikh Maher Al-Muaiqly while reading the page](https://a-lamloum.github.io/telegram-quran-publisher/).** The [standalone HTML file](docs/index.html) includes both the image and the recording, so you can also download it and open it offline. Page image: King Saud University. Audio: EveryAyah.
+**Recitation by Sheikh Maher Al-Muaiqly**
+
+<audio controls preload="none" aria-label="Al-Fatihah recited by Sheikh Maher Al-Muaiqly" src="examples/page-001.mp3"></audio>
+
+[Listen if your README viewer hides the player](https://a-lamloum.github.io/telegram-quran-publisher/). Page image: King Saud University. Audio: EveryAyah.
 
 ## Publisher examples
 
