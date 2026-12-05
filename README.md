@@ -18,8 +18,8 @@ Choose **one folder per Apps Script project**:
 
 | Folder | Telegram destination | Daily reading | Berlin time | Starting page | Dhikr poll choices |
 | --- | --- | --- | --- | --- | --- |
-| [`one-page`](one-page/) | Channel | 1 page | 06:30 | 1 | 1, 5, 10 |
-| [`two-page`](two-page/) | Channel or forum topic | 2 pages | 21:30 | 1 | 3, 5, 10 |
+| [`one-page`](one-page/) | Channel | 1 page | 06:30 | 1 | 3 options |
+| [`two-page`](two-page/) | Channel or forum topic | 2 pages | 21:30 | 1 | 3 options |
 
 Both examples use `2026-10-31` as the earliest posting date, advance after a completed reading, and repeat after page 604. `Config.gs` contains the editable defaults, including the Arabic prayers, image source (King Saud University) and audio source (EveryAyah). Posting times are approximate because Google schedules the triggers.
 
@@ -32,6 +32,16 @@ Both examples use `2026-10-31` as the earliest posting date, advance after a com
 3. In **Project Settings → Script properties**, add `BOT_TOKEN` (from BotFather) and `CHANNEL_ID` (the channel’s `@username` or numeric chat ID). For a forum group, use its numeric chat ID and also set `TOPIC_ID` to the desired thread number, e.g. `2`. Omit `TOPIC_ID` for a channel. Keep credentials in Script Properties, outside the source files.
 4. Optional: set `TEST_CHAT_ID` to a separate test destination where the bot is an administrator. For a test forum, also set `TEST_TOPIC_ID`. Run `sendTest` to send a sample there without advancing the reading.
 5. Select **`install`** in the editor, click **Run**, and approve Google’s authorization prompt. Run **`showStatus`** to check the next page in the execution log. Under **Triggers**, look for `scheduledTick`. No web-app deployment is required.
+
+## Change the dhikr poll choices
+
+Both publishers default to **1, 5, and 10**. To change the choices for every dhikr poll, edit this one line at the top of your project's `Config.gs` and save:
+
+```javascript
+const DHIKR_OPTIONS = ['1', '5', '10'];
+```
+
+For example, use `['3', '7', '15']`. Keep each choice in quotes. The next new reading uses the new choices; a reading already in progress keeps its original poll.
 
 ## Change the reciter
 
