@@ -18,12 +18,14 @@ Choose **one folder per Apps Script project**:
 
 | Folder | Telegram destination | Daily reading | Berlin time | Starting page | Dhikr poll choices |
 | --- | --- | --- | --- | --- | --- |
-| [`one-page`](one-page/) | Channel | 1 page | 06:30 | 14 | 1, 5, 10 |
-| [`two-page`](two-page/) | Channel or forum topic | 2 pages | 21:30 | 195 | 3, 5, 10 |
+| [`one-page`](one-page/) | Channel | 1 page | 06:30 | 1 | 1, 5, 10 |
+| [`two-page`](two-page/) | Channel or forum topic | 2 pages | 21:30 | 1 | 3, 5, 10 |
 
 Both examples use `2026-10-31` as the earliest posting date, advance after a completed reading, and repeat after page 604. `Config.gs` contains the editable defaults, including the Arabic prayers, image source (King Saud University) and audio source (EveryAyah). Posting times are approximate because Google schedules the triggers.
 
 ## Activate a new publisher
+
+**Choose your starting page:** Before running `install` for the first time, open `Config.gs`. Leave `START_PAGE: 1` to begin with Al-Fatihah, or set it to any whole number from 1 to 604. For example, `START_PAGE: 42` starts the one-page publisher on page 42 and the two-page publisher on pages 42 and 43. Changing this setting after installation does not reset saved progress.
 
 1. Create a Telegram bot with **@BotFather**. Add it as an administrator in the destination; for a channel, grant **Post Messages**. Use a separate destination when trying this alongside an existing publisher.
 2. Create a project at [Google Apps Script](https://script.google.com/). Copy **all `.gs` files from one folder** into the editor as separate Script files with matching names (the editor adds `.gs`). In **Project Settings**, enable **Show “appsscript.json” manifest file in editor**, then replace the manifest contents with the `appsscript.json` from that folder.

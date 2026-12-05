@@ -3,7 +3,7 @@ const CONFIG = {
   TIME_ZONE: 'Europe/Berlin', // مثال: Asia/Riyadh أو Africa/Cairo
   PUBLISH_TIME: '06:30',     // موعد محلي تقريبي؛ يُستخدم مؤقّت إعادة المحاولة للورد غير المكتمل فقط.
   START_DATE: '2026-10-31',           // مطلوب: YYYY-MM-DD
-  START_PAGE: 14,            // مطلوب: أول صفحة ستُنشر، من 1 إلى 604
+  START_PAGE: 1,             // أول صفحة عند التثبيت لأول مرة، من 1 إلى 604
   REPEAT_AFTER_604: true,
   PHOTO_PATTERN: 'https://quran.ksu.edu.sa/png_big/{page}.png',
   AUDIO_PATTERN: 'https://everyayah.com/data/Maher_AlMuaiqly_64kbps/PageMp3s/Page{padded}.mp3',
