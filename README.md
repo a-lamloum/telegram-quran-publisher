@@ -24,14 +24,14 @@ Both examples use `2026-10-31` as the earliest posting date, advance after a com
 The audio comes from [EveryAyah’s reciter directory](https://everyayah.com/data/). The page images come from [King Saud University’s Quran website](https://quran.ksu.edu.sa/); changing the voice does not change the images.
 
 1. Choose a reciter on EveryAyah and open their `PageMp3s` folder. This publisher needs one MP3 per **page**, so choose a folder with files such as `Page001.mp3`, rather than individual verse recordings.
-2. In your Apps Script project’s `Config.gs`, replace `AUDIO_PATTERN` (the recording URL) and `RECITER` (the name shown in Telegram). For example, to switch from Maher Al-Muaiqly to **Mishary Alafasy**, use:
+2. In your Apps Script project’s `Config.gs`, set `AUDIO_PATTERN` (the recording URL) and `RECITER` (the name shown in Telegram). The example below uses **Maher Al-Muaiqly**, the current default. To use another reciter, replace the EveryAyah folder name and update the displayed name to match.
 
    ```javascript
-   AUDIO_PATTERN: 'https://everyayah.com/data/Alafasy_64kbps/PageMp3s/Page{padded}.mp3',
-   RECITER: 'الشيخ مشاري العفاسي',
+   AUDIO_PATTERN: 'https://everyayah.com/data/Maher_AlMuaiqly_64kbps/PageMp3s/Page{padded}.mp3',
+   RECITER: 'الشيخ ماهر المعيقلي',
    ```
 
-   Keep `{padded}` in the URL. The script replaces it with the three-digit page number, as in [Alafasy’s recording of page 014](https://everyayah.com/data/Alafasy_64kbps/PageMp3s/Page014.mp3).
+   Keep `{padded}` in the URL. The script replaces it with the three-digit page number, as in [Maher Al-Muaiqly’s recording of page 014](https://everyayah.com/data/Maher_AlMuaiqly_64kbps/PageMp3s/Page014.mp3).
 3. Save `Config.gs`. If you configured a separate test destination, run `sendTest` to hear the new voice. The next scheduled reading uses the saved settings; there is no need to run `install` again or reset your page.
 
 ## Operation
