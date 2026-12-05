@@ -2,6 +2,16 @@
 
 Publish a daily Quran reading from Google Apps Script: a page image and Maher Al-Muaiqly’s recitation for each page, followed by a reading poll and a rotating dhikr poll. The publisher saves its progress between runs and checks for uncertain sends before retrying.
 
+## Sample reading: Al-Fatihah (page 1)
+
+<img src="examples/page-001.png" alt="Quran page 1: the seven verses of Surah Al-Fatihah in Arabic" width="360">
+
+<audio controls preload="none" src="examples/page-001.mp3"></audio>
+
+**Recitation: Sheikh Maher Al-Muaiqly.** [Page and recitation together (MP4)](examples/page-001.mp4) · [Original recording (MP3)](examples/page-001.mp3). The page image is from King Saud University and the recording is from EveryAyah.
+
+## Publisher examples
+
 Choose **one folder per Apps Script project**:
 
 | Folder | Telegram destination | Daily reading | Berlin time | Starting page | Dhikr poll choices |
